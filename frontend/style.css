@@ -1,0 +1,84 @@
+body {
+  background: #0d1117;
+  color: #c9d1d9;
+  font-family: Arial;
+}
+
+.header {
+  padding: 10px;
+  background: #161b22;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  height: 70vh;
+}
+
+.chat {
+  flex: 2;
+  padding: 10px;
+}
+
+#chatBox {
+  height: 90%;
+  overflow-y: auto;
+}
+
+#chatInput {
+  width: 100%;
+  padding: 10px;
+  background: #161b22;
+  border: none;
+  color: white;
+}
+
+.tools {
+  flex: 1;
+  padding: 10px;
+  background: #161b22;
+  overflow-y: auto;
+}
+
+.logs {
+  height: 20vh;
+  overflow-y: auto;
+  background: #010409;
+  padding: 10px;
+}
+
+button {
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+  background: #238636;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.group-title {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.param {
+  width: 100%;
+  margin: 3px 0;
+  padding: 5px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: white;
+}
+
+pre.json {
+  background: #010409;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.json-key { color: #79c0ff; }
+.json-string { color: #a5d6ff; }
+.json-number { color: #f2cc60; }
+.json-boolean { color: #ff7b72; }
+.json-null { color: #ff7b72; }
